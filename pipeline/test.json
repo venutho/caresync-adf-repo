@@ -3,7 +3,7 @@
 	"properties": {
 		"activities": [
 			{
-				"name": "CPY_",
+				"name": "CPY_POSTGRES_ADLS",
 				"type": "Copy",
 				"dependsOn": [],
 				"policy": {
